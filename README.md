@@ -8,3 +8,4 @@
 | `classQnA/` | classQnA | [시연](https://classroom-question-queue-production.up.railway.app/) |
 | `ansimlink/` | 안심링크 | [확장 프로그램 다운로드](https://nnooww.github.io/ansimlink/ansimlink-extension.zip) |
 | `mathgame/` | mathgame | [게임](https://nnooww.github.io/mathgame/) |
+| `qualifications-explorer/` | 자격증 탐색기 | [코드와 배포 ZIP](https://github.com/nnooww/qualifications-explorer) |
